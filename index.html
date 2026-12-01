@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>バレー作戦ボード サポート</title>
+<style>
+  :root {
+    --bg: #EEF3FF;
+    --surface: #FFFFFF;
+    --ink: #1E2A5A;
+    --ink-muted: #4A5785;
+    --line: #D4DDF0;
+    --accent: #2B59FF;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0E1424;
+      --surface: #161E33;
+      --ink: #E7ECFB;
+      --ink-muted: #99A6CC;
+      --line: #2A3657;
+      --accent: #7E9BFF;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Hiragino Maru Gothic ProN", "Hiragino Sans", "Yu Gothic", system-ui, sans-serif;
+    font-size: 16px;
+    line-height: 1.9;
+  }
+  .wrap {
+    max-width: 680px;
+    margin-inline: auto;
+    padding-inline: 20px;
+    padding-block: 48px 72px;
+  }
+  h1 {
+    font-size: 28px;
+    line-height: 1.4;
+    margin: 0 0 8px;
+  }
+  .sub { color: var(--ink-muted); margin: 0 0 36px; }
+  h2 {
+    font-size: 19px;
+    margin: 40px 0 12px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--line);
+  }
+  h3 { font-size: 16px; margin: 24px 0 4px; }
+  p { margin: 0 0 14px; }
+  ul { margin: 0 0 14px; padding-left: 1.3em; }
+  li { margin-bottom: 6px; }
+  a { color: var(--accent); }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 20px 24px;
+    margin-bottom: 14px;
+  }
+  @media (prefers-color-scheme: dark) {
+    footer {
+    margin-top: 48px;
+    padding-top: 20px;
+    border-top: 1px solid var(--line);
+    color: var(--ink-muted);
+    font-size: 14px;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+
+  <h1>バレー作戦ボード サポート</h1>
+  <p class="sub">iPhone / iPad 向けのバレーボール作戦ボードアプリです。</p>
+
+  <h2>お問い合わせ</h2>
+  <div class="card">
+    <p>不具合の報告、ご要望、その他のお問い合わせはこちらへお願いします。</p>
+    <p><strong><a href="mailto:nkvb_bzimvg27c@outlook.jp">nkvb_bzimvg27c@outlook.jp</a></strong></p>
+    <p style="margin-bottom:0">不具合の報告の際は、お使いの機種（iPhone / iPad の種類）、iOS のバージョン、どの操作で起きたかを添えていただけると調査が早くなります。</p>
+  </div>
+
+  <h2>対応環境</h2>
+  <ul>
+    <li>iOS 17.0 以降の iPhone</li>
+    <li>iPadOS 17.0 以降の iPad</li>
+    <li>縦向き・横向きの両方に対応しています</li>
+  </ul>
+
+  <h2>よくある質問</h2>
+
+  <h3>作ったフォーメーションはどこに保存されますか？</h3>
+  <p>お使いの端末の中だけに保存されます。インターネット上のサーバーには送信されません。詳しくは<a href="privacy.html">プライバシーポリシー</a>をご覧ください。</p>
+
+  <h3>別の端末とデータを共有できますか？</h3>
+  <p>現在のバージョンでは対応していません。iPhone で作ったフォーメーションは iPad には引き継がれません。</p>
+
+  <h3>アプリを削除するとデータはどうなりますか？</h3>
+  <p>保存したフォーメーションと選手名簿もすべて削除されます。消えては困るものは、画像として書き出して共有しておくことをおすすめします。</p>
+
+  <h3>作戦をチームのメンバーに見せたいのですが</h3>
+  <p>ボード画面の共有ボタンから PNG 画像として書き出せます。書き出した画像は、LINE やメールなど普段お使いのアプリで送れます。</p>
+
+  <h3>ローテーションはどう使いますか？</h3>
+  <p>ボード画面のローテ表示をタップすると R1〜R6 を切り替えられます。「ローテを回す」を押すと、自チームの選手が時計回りに 1 つずつ移動します。6 つのローテーションをまとめて 1 つのフォーメーションとして保存することもできます。</p>
+
+  <h3>選手が動く様子を見せられますか？</h3>
+  <p>コマ（フレーム）を追加して選手を動かし、再生ボタンを押すと、コマの間を補間して動く様子が再生されます。1 つの配置につき最大 10 コマまで作れます。</p>
+
+  <footer>
+    <p><a href="privacy.html">プライバシーポリシー</a></p>
+  </footer>
+
+</div>
+</body>
+</html>
